@@ -1,2 +1,3 @@
-# forge-xqw464
-Built by AppForge: مُنشئ التطبيقات
+# مُنشئ التطبيقات
+
+Built by AppForge. Web files: `app/src/main/assets/www`. Backend: `server/`.
